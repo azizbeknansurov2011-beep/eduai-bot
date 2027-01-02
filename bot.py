@@ -2,7 +2,7 @@ import os
 import telebot
 from groq import Groq
 
-TELEGRAM_TOKEN = "9024105989:AAHU9fzADn0v0Cs8PCQABIF_..."
+TELEGRAM_TOKEN = "9024105989:AAHU9fzADn0v0Cs8PCQABIF_AegX6-VuLxA"
 GROQ_API_KEY = os.environ.get("GROQ_API_KEY")
 
 client = Groq(api_key=GROQ_API_KEY)
